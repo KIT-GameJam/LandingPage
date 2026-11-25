@@ -32,6 +32,11 @@
       class="mt-12 grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 lg:grid-cols-3"
     >
       <CardEvent
+        :title="$t('home.schedule.events.7.title')"
+        :desc="$t('home.schedule.events.7.desc')"
+        :date="$t('home.schedule.events.7.date')"
+      />
+      <CardEvent
         :title="$t('home.schedule.events.6.title')"
         :desc="$t('home.schedule.events.6.desc')"
         :date="$t('home.schedule.events.6.date')"

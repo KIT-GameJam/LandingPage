@@ -62,7 +62,7 @@
         "3": {
           "date": "Fr 30.01.26 - So 01.02.26",
           "desc": "Wir veranstalten zum ersten Mal eine eigene Global Game Jam Site. Dank der Förderung durch THE LÄND können wir euch viele Angebote kostenlos bereitstellen. Alle Deatils und die Anmeldung befinden sich auf unserer GGJ-Site Seite.",
-          "title": "🌍 GGJ goes THE LÄND: KIT GameJam"
+          "title": "🌍 GGJ goes THE LÄND: KIT GameJam 26"
         },
         "4": {
           "date": "Fr 24.04.26 - So 26.04.26",
@@ -77,7 +77,12 @@
         "6": {
           "date": "Fr 02.10.26 - So 04.10.26",
           "desc": "Die vierte KIT GameJam findet nach der Sommer-Klausurenphase im Oktober statt! Es wird eine Offline-Jam, in der ihr nach Bekanntgabe des Themas 48 Stunden Zeit für die Entwicklung eines Spiels habt. Wir stellen euch dabei Verpflegung und Räumlichkeiten für eine angenehme Arbeitsatmosphäre zur Verfügung.",
-          "title": "🫘 DattelJam"
+          "title": "🌴 DattelJam"
+        },
+        "7": {
+          "date": "Fr 29.01.27 - So 31.01.27",
+          "desc": "Verbringe ein Wochenende damit, alleine oder im Team ein Spiel von Grund auf zu entwickeln – gemeinsam mit tausenden Jammer*innen weltweit. Dank der Förderung durch THE LÄND können wir euch viele Angebote kostenlos bereitstellen.",
+          "title": "🌍 GGJ goes THE LÄND: KIT GameJam Karlsruhe"
         }
       },
       "past": "Vergangen",
