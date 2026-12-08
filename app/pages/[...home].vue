@@ -35,6 +35,7 @@
         :title="$t('home.schedule.events.7.title')"
         :desc="$t('home.schedule.events.7.desc')"
         :date="$t('home.schedule.events.7.date')"
+        link="https://globalgamejam.org/jam-sites/2027/ggj27-goes-land-kit-gamejam-karlsruhe"
       />
       <CardEvent
         :title="$t('home.schedule.events.6.title')"
